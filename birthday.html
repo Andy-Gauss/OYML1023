@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生日快乐！</title>
+    <link rel="stylesheet" href="birthday.css">
+</head>
+<body>
+    <div class="container" id="page1">
+        <h1>🎂 生日快乐！</h1>
+        <p>今天是一个特别的日子，我想对你说...</p>
+        <button onclick="showPage('page2')">继续</button>
+    </div>
+
+    <div class="container hidden" id="page2">
+        <h1>给最特别的你</h1>
+        <div class="message">
+            <p>这里写下你想对她说的生日祝福...</p>
+        </div>
+        <div class="nav-buttons">
+            <button class="back-btn" onclick="goBack()">返回</button>
+            <button onclick="showPage('page3')">继续</button>
+        </div>
+    </div>
+
+    <div class="container hidden" id="page3">
+        <h1>我们的回忆</h1>
+        <div class="message">
+            <p>这里写下你们的美好回忆...</p>
+        </div>
+        <div class="nav-buttons">
+            <button class="back-btn" onclick="goBack()">返回</button>
+            <button onclick="showPage('page4')">继续</button>
+        </div>
+    </div>
+
+    <div class="container hidden" id="page4">
+        <h1>未来的期许</h1>
+        <div class="message">
+            <p>这里写下你对未来的期许...</p>
+        </div>
+        <div class="nav-buttons">
+            <button class="back-btn" onclick="goBack()">返回</button>
+        </div>
+    </div>
+
+    <script src="birthday.js"></script>
+</body>
+</html>
